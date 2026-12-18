@@ -15,6 +15,7 @@ This repo has an ever growing collection of simple apps that demonstrate how to 
 |action-apis|put an api in front of a runtime action|
 |async-request-reply|proxy web-action calls to a long running action|
 |state-memos|a demo application using app builder state|
+|app-builder-database/helpdesk-worklist|a helpdesk queue demonstrating App Builder Database schema validation, indexes, and conditional updates|
 
 ### How to install
 
